@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Student Marks Predictor",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/student_marks_predictor.py",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
